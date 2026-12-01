@@ -1,6 +1,6 @@
 ## 👋 Hey, I'm Anthony
 
-I'm a senior developer at Lancaster University. I work on student-facing mobile services, applied AI, and research software with the IT Partnering and Innovation team. [See my Lancaster University work](https://anthonyhumphreys.dev/#platforms).
+I'm a senior developer at Lancaster University. I work on student-facing mobile services, applied AI, and research software with the Innovation team. [See my Lancaster University work](https://anthonyhumphreys.dev/#platforms).
 
 ## Mezair Desktop
 
