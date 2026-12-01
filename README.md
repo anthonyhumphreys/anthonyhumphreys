@@ -1,26 +1,24 @@
 ## 👋 Hey, I'm Anthony
 
-Senior Developer at Lancaster University.
-I build production systems, AI-powered tools, and...well, all sorts.
+I'm a senior developer at Lancaster University. I work on student-facing mobile services, applied AI, and research software with the IT Partnering and Innovation team. [See my Lancaster University work](https://anthonyhumphreys.dev/#platforms).
 
-2026 is going to be my year of shipping and exploring new tech and ideas. I am aiming to build in public, stream, and create content around development, my workflow and projects as well as AI in general.
+## Mezair Desktop
 
-My site and blog live at https://anthonyhumphreys.dev.
+My main independent open-source project is [Mezair](https://mezair.dev). I built Mezair Desktop to run Codex, Claude Code, Cursor, and other coding agents in local repositories. It keeps work items, agent sessions, Git diffs, and test results together so you can review what changed before you commit.
 
-Currently building:
-- ⚒️ **Anvil** — agentic development tooling around repo-aware coding, safer dependency workflows, and shared execution infrastructure
-- 🎲 **GMprentice** — AI sandbox for practising GMing without a table - currently in beta https://gmprentice.app
-- ✨ **SPARK** - System Planning & Architecture with Reasoning/Knowledge - Solutions Architect as a Service
-- 💷 **Buy It Once** - BuyOnce helps you understand the true value of what you own. Cost-per-year insights, lifespan tracking, and calm replacement decisions.
-- 🎥 **Dev Influencer Companion** - App to help keep track of content, links and code snippets for developer influencers and content creators
-- See more at https://anthonyhumphreys.dev
-- 🛠️ Innovation at Lancaster University (mobile, cloud, AI)
+[Get started with Mezair Desktop](https://mezair.dev/docs/desktop/quickstart) · [Source on GitHub](https://github.com/anthonyhumphreys/mezair)
 
-Anvil is where a lot of my current open-source energy is going:
-- [`anvil`](https://github.com/anthonyhumphreys/anvil) — the main workspace for Anvil Desktop, Registry, Cloud, and the public docs/site
-- [`anvil-app`](https://github.com/anthonyhumphreys/anvil/tree/main/anvil-app) — the desktop agentic development environment
-- [`anvil-registry`](https://github.com/anthonyhumphreys/anvil/tree/main/anvil-registry) — an npm-compatible registry gateway focused on install policy, caching, and package analysis
-- [`anvil-cloud`](https://github.com/anthonyhumphreys/anvil/tree/main/anvil-cloud) — early shared execution and coordination infrastructure for agentic workflows
+Mezair also includes [Registry](https://mezair.dev/docs/registry/quickstart) for npm dependency policy and [Cloud](https://mezair.dev/docs/cloud/overview) for TypeScript app backends.
+
+## Other independent projects
+
+- [Lexio](https://www.lexio.app/) is my studio for small apps and experiments.
+- [GMprentice](https://gmprentice.app) is an AI sandbox for practising how to run tabletop games.
+- **SPARK** is an AI-assisted architecture planning tool.
+- **Buy It Once** helps you compare purchases by cost per year and expected lifespan.
+- **Dev Influencer Companion** keeps track of content, links, and code snippets for developer creators.
+
+More projects and writing are on [my site](https://anthonyhumphreys.dev).
 
 I care about:
 - Shipping and iteration over perfection
@@ -61,6 +59,7 @@ I care about:
 
 ## 🌱 Elsewhere
 
+- LinkedIn: https://www.linkedin.com/in/anthonyphumphreys
 - X / Twitter: @aphumphreys
 - Site / blog: https://anthonyhumphreys.dev
 - dev.to: https://dev.to/anthonyhumphreys
