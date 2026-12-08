@@ -1,8 +1,14 @@
 ## 👋 Hey, I'm Anthony
 
-I'm a senior developer at Lancaster University. I work on student-facing mobile services, applied AI, and research software with the Innovation team. [See my Lancaster University work](https://anthonyhumphreys.dev/#platforms).
+## Lancaster University
 
-## Mezair Desktop
+I'm a senior developer in Lancaster University's Innovation team. I work on student-facing mobile services, applied AI, and research software. [See my Lancaster University work](https://anthonyhumphreys.dev/#platforms).
+
+## Independent work
+
+I build software outside my university role and share my own AI workflows, experiments, and project walkthroughs on [my YouTube channel](https://www.youtube.com/@anthonyhumphreysdev).
+
+### Mezair Desktop
 
 My main independent open-source project is [Mezair](https://mezair.dev). I built Mezair Desktop to run Codex, Claude Code, Cursor, and other coding agents in local repositories. It keeps work items, agent sessions, Git diffs, and test results together so you can review what changed before you commit.
 
@@ -10,7 +16,7 @@ My main independent open-source project is [Mezair](https://mezair.dev). I built
 
 Mezair also includes [Registry](https://mezair.dev/docs/registry/quickstart) for npm dependency policy and [Cloud](https://mezair.dev/docs/cloud/overview) for TypeScript app backends.
 
-## Other independent projects
+### Other independent projects
 
 - [Lexio](https://www.lexio.app/) is my studio for small apps and experiments.
 - [GMprentice](https://gmprentice.app) is an AI sandbox for practising how to run tabletop games.
