@@ -19,7 +19,7 @@ Mezair also includes [Registry](https://mezair.dev/docs/registry/quickstart) for
 ### Other independent projects
 
 - [Lexio](https://www.lexio.app/) is my studio for small apps and experiments.
-- [GMprentice](https://gmprentice.app) is an AI sandbox for practising how to run tabletop games.
+- [GMprentice](https://gmprentice.lexio.app) is an AI sandbox for practising how to run tabletop games.
 - **SPARK** is an AI-assisted architecture planning tool.
 - **Buy It Once** helps you compare purchases by cost per year and expected lifespan.
 - **Dev Influencer Companion** keeps track of content, links, and code snippets for developer creators.
